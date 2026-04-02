@@ -30,7 +30,8 @@ Total emissions are defined as: ***E(t) = N(t)⋅ EF(t)***
 
 - EF(t): Emission factor per vehicle
 
-*** Rate of Change of Emissions ***
+***Rate of Change of Emissions***
+
 ***dt/dE ​= r(t)N(t)EF(t) + N(t)dEF/dt***​
 
 ### Key Insight
